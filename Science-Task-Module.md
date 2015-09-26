@@ -1,3 +1,6 @@
+### Under Construction
+This page is currently being created. Feel free to edit it for any information that is needed.
+
 # About
 The Science Module is a core requirement for URC and is unique from the other projects as it involves the consultation and integration of advanced scientific principles into the rover design. The chosen approach for this design required deep integration with both the mechanical and electrical designs.
 
