@@ -3,6 +3,7 @@ A slightly less organized collection of system ideas and specifications. Once de
 
 Please feel free to make non-destructive edits. If the edit is destructive and you are not Liam or Austin, please create a ticket for it to be removed!
 
+Needs some formatting love. :dancers: 
 # Modules
 ## Battery management system 
 - using dev kit. Reading through data sheet.
