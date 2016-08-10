@@ -10,7 +10,7 @@ To make GitHub just a little more powerful (and fun!), we also use ZenHub. Go to
 Once it is installed, you should see a purple "Z" button and ZenHub will automatically help you connect your account.
 
 ### Slack
-You can sign up with your usask.ca, mst.edu or usst.ca email! Just go to https://usst.slack.com/signup and follow the instructions.
+You can sign up with your usask.ca, mst.edu or usst.ca email! Just go to https://usst.slack.com/signup and follow the instructions. Make sure to say hello so we can make sure you get credit for your contributions! :)
 
 For everyone else, please send an email to recruitment@usst.ca and we will help you get set up.
 
