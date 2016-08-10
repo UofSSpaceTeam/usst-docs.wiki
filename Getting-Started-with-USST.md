@@ -75,4 +75,4 @@ Stay tuned for a more detailed guide on how the PDM, GitHub and STL files will c
 These are there for adding any important design information, documentation, or links to other reference designs.
 
 # Staying in Touch
-All imp
+All important team information will be in the #general channel on Slack. Make sure to sign up as that's where all the fun is! If its super-important you might even get an email.
