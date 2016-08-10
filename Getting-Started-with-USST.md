@@ -20,7 +20,7 @@ https://drive.google.com/folderview?id=0ByloMJesKaMVNk1OX0RsS2h0TVE&usp=sharing
 
 ### Solidworks and PDM
 Some of our mechanical designs are managed through Soidworks and the Workgroup PDM software. In order to use it, you will need to be on the usask network or work through a the campus VPN.
-We have a limited number of Solidworks licenses to give away to team members. Please contact mechanical@usst.ca or vpeng@usst.ca for help getting set up!
+We have a limited number of Solidworks licenses to give away to team members. Please contact mechanical@usst.ca or vpeng@usst.ca for help getting set up, or ask on Slack!
 
 ## GitHub Roadmap
 ### Software Repositories
