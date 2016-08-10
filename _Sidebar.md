@@ -1,1 +1,1 @@
-Thanks for visiting the University of Saskatchewan Space Design Team! To get started check out 
+Thanks for visiting the University of Saskatchewan Space Design Team! To get started check out [Getting Started with USST](https://github.com/UofSSpaceDesignTeam/usst-docs/wiki/Getting-Started-with-USST).
