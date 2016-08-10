@@ -1,0 +1,1 @@
+Thanks for visiting the University of Saskatchewan Space Design Team! To get started check out 
