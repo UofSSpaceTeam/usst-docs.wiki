@@ -1,1 +1,1 @@
-Welcome to the rover-design-docs wiki! If you're new, check out [Getting Started]!(https://github.com/UofSSpaceDesignTeam/usst-docs/wiki/Getting-Started-with-USST)
+Welcome to the rover-design-docs wiki! If you're new, check out [Getting Started](https://github.com/UofSSpaceDesignTeam/usst-docs/wiki/Getting-Started-with-USST)!
