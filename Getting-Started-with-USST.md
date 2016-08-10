@@ -22,7 +22,7 @@ https://drive.google.com/folderview?id=0ByloMJesKaMVNk1OX0RsS2h0TVE&usp=sharing
 Some of our mechanical designs are managed through Soidworks and the Workgroup PDM software. In order to use it, you will need to be on the usask network or work through a the campus VPN.
 We have a limited number of Solidworks licenses to give away to team members. Please contact mechanical@usst.ca or vpeng@usst.ca for help getting set up!
 
-## Roadmap
+## GitHub Roadmap
 ### Software Repositories
 **roveberrypy:** Rover core python software framework. We are proud of this system and are happy to give back to the open source community!
 **rover-webgui:** The web interface for operating the rover. Built with BottlePy!
@@ -50,8 +50,12 @@ We have a limited number of Solidworks licenses to give away to team members. Pl
 **usst-legacy:** Beware! Old code for old projects no longer compatible with the current design.
 
 ## Tools
-The team uses GitHub for almost everything project related.
+The team uses GitHub for almost everything project related. If you're on Windows, you may want some additional tools. See <here> for more information!
 
 ## USST Flow
 ### Software
-Our aim is to keep project management out of your way 
+Our aim is to keep project management out of your way so you can solve problems and commit your code as easy as possible!
+
+Almost all repositories have an issues list, and if you're using ZenHub, a task board. Each one of those issues is attached to a Milestone.
+
+With Git, the core idea is to work from branches.
