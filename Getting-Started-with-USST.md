@@ -56,6 +56,23 @@ The team uses GitHub for almost everything project related. If you're on Windows
 ### Software
 Our aim is to keep project management out of your way so you can solve problems and commit your code as easy as possible!
 
-Almost all repositories have an issues list, and if you're using ZenHub, a task board. Each one of those issues is attached to a Milestone.
+Almost all repositories have an *issues* list, and if you're using ZenHub they are organized nicely onto a task board. A few of those issues are attached to a Milestone and together they solve a problem or create a new feature.
 
-With Git, the core idea is to work from branches.
+With Git, the core idea is to work from branches so that nobody else affects your work! Typically, each milestone will have a branch already created for you. If not, go ahead and branch one off *master* for yourself!
+
+When you're done, we want to make sure that master stays clean so others can make their own branches. Instead, make a pull-request to *dev*. Everyone at USST will be able to look at your code and if there are no issues the pull request can be accepted! When *dev* is looking good and ready to work on again, one of the team leads will push it to *master*.
+
+If something happens, like you found a new bug in our *dev*, make sure to create an issue! You can even make a *hotfix* branch if you like, or let someone else deal with it!
+
+Stay tuned for a nice flowchart of this process.
+
+### Hardware
+There typically is not nearly as much collaboration with hardware such as PCBs or mechanical designs - people like keep to themselves and design their own hardware. For each major component or project, team members can create their own branch and work in their own folder. When something is looking good, feel free to make a pull request to dev, and one of the team members will sort out any merge issues for you.
+
+Stay tuned for a more detailed guide on how the PDM, GitHub and STL files will come together!
+
+### Wiki Pages
+These are there for adding any important design information, documentation, or links to other reference designs.
+
+# Staying in Touch
+All imp
