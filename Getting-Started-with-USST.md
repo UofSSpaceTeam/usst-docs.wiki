@@ -22,3 +22,28 @@ https://drive.google.com/folderview?id=0ByloMJesKaMVNk1OX0RsS2h0TVE&usp=sharing
 Some of our mechanical designs are managed through Soidworks and the Workgroup PDM software. In order to use it, you will need to be on the usask network or work through a the campus VPN.
 We have a limited number of Solidworks licenses to give away to team members. Please contact mechanical@usst.ca or vpeng@usst.ca for help getting set up!
 
+## Roadmap
+### Software Repositories
+**roveberrypy:** rover core python software framework. We are proud of this system and are happy to give back to the open source community!
+**rover-webgui:** the web interface for operating the rover. Built with BottlePy!
+**rover-user:** any other user code and documentation for working with the rover, such as cameras and configuration tools.
+**rover-os:** the operating system built for the current core computer board, and any setup tools.
+**rover-embedded:** all the embedded C code that runs on each individual chip.
+
+## Hardware Repositories
+**rover-mechanical:** STL files mirroring our mechanical team for quick 3D Printing, as well as design information.
+**rover-hardware:** PCB designs for all of our electrical designs. Built with KiCad!
+
+## Team Repositories
+**usst-electronics:** General KiCad parts for all kinds of projects at USST.
+**usst-balloon:** Our High Altitude Balloon project
+**usst-navigation:** Autonomous navigation software and simulation project
+**usst-docs:** General team information, tutorials, and other fun stuff!
+**usst-legacy:** Beware! Old code for old projects no longer compatible with the current design.
+
+## Tools
+The team uses GitHub for almost everything project related.
+
+## USST Flow
+### Software
+Our aim is to keep project management out of your way 
