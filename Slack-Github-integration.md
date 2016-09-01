@@ -1,4 +1,3 @@
-#Github Slack integration.
 This page will explain how to make github activity appear in slack. This method allows for fine control over what types of activity gets posted in which channels, for example: issues, pull requests, and comments show up in #github_issues, and pushing, commiting, merging branches is posted in #github. This meens that software people can be notified when code is changed, and project managers can get notification of project status without getting spamed by code things. You will need administration privilages on the github repository to do this.
 
 1. Go to the [configuration page](https://usst.slack.com/apps/A0F7YS2SX-github) for the github integration in slack. There should be a list of configurations. If the channel you want to target is in the list, click on the edit configuration button for the desired channel, and skip to step 3.
