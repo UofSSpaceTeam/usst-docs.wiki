@@ -3,7 +3,7 @@ everything you need to contribute to our team and follow are workflow. Nothing
 more, nothing less.
 I will be using git on the command line, as it is the most stable and feature
 complete way to use git, and you can copy and paste the commands to your shell
-:winking:. If you want to you can try using a graphical front end to git, but
+:wink: . If you want to you can try using a graphical front end to git, but
 keep in mind that we have had issues with some of them in the past, and not all
 of git's features will be accessible.
 
@@ -57,6 +57,7 @@ This is the basic process of how changes are made with git:
 - Add changes or new files to git.
 - Commit them to git.
 - Repeat
+
 The next few steps will explain these in detail
 
 Before we make changes to the code, enter ```git status```.
@@ -68,7 +69,7 @@ Your branch is up-to-date with 'origin/master'.
 nothing to commit, working tree clean
 ```
 
-We'll talk about branches later, but note the third line sais.
+We'll talk about branches later, but note the third line says.
 Lets create a new file. With the text editor of your choice, make a new file and
 write something in it.
 
@@ -133,13 +134,13 @@ earlier. Git will print out something like:
 The first line states what branch the commit was on (master), and the
 hexidecimal number is the first bit of the hash code of the commit. Every
 commit has a unique hash code, and this is how we can identify commits when we
-want to roll back to them latter on.
+want to roll back to them later on.
 
 The second line tells us how many changes were made, as well as the type of
 changes.
 
-I forget know what the third line means, so it's not important. Read the
-official documentation if you're currious :winking:
+I forget what the third line means, so it's not important. Read the
+official documentation if you're currious :wink:
 
 Enter ```git status``` again and you should get:
 
@@ -192,7 +193,7 @@ Git knows about the file "Carls-test.txt" already, but it noticed that it was
 changed since the last commit, and gives us some options of what to do. We've
 seen ```git add``` already, but the other useful command is ```git checkout --
 <file>```. As git describes, this will discard the changes made to <file> since the last
-commit.
+commit. This is useful if you've messed things up and want to throw it away and start over.
 
 We could use ```git add``` to stage this for the next commit, but instead I will
 use a shortcut. The command ```git commit -a``` adds all the changes (provided
@@ -205,9 +206,10 @@ Now that we have made some changes, lets get this on Github. This step is easy.
 Simply run ```git push```. This will push the branch you're currently in
 (master) to the remote named "origin". Knowing about how remote repositories
 work in git is not necesarry for the day to day usage that you will be doing, so
-I'll leave that to you to research on your own if you're interested. Here is my
+I'll leave that to research on your own if you're interested. Here is my
 output for ```git push```:
 
+```
 Username for 'https://github.com': ottopasuuna
 Password for 'https://ottopasuuna@github.com':
 Counting objects: 6, done.
@@ -217,6 +219,7 @@ Writing objects: 100% (6/6), 639 bytes | 0 bytes/s, done.
 Total 6 (delta 0), reused 0 (delta 0)
 To https://github.com/UofSSpaceDesignTeam/github-testing.git
    fb338f9..b51b113  master -> master
+```
 
 If you cloned the repo with HTTPS (which is the default), it will prompt you for
 your github username and password. You can look up how to configure git to
@@ -237,7 +240,7 @@ this up because sometimes you will update your local repo with ```git pull```,
 and have to deal with a "merge conflict". This happens when someone else changes
 the same things that you did, but changed it differently. This is where git gets messy and hard
 to use. If you thought the process of committing was annoying, merge conflicts
-are worse! Luckily, we have a git workflow as described in [this wiki page]().
+are worse! Luckily, we have a git workflow as described in [this wiki page](https://github.com/UofSSpaceDesignTeam/rover-software/wiki/USST-git-work-flow).
 The goal of a workflow is to eliminate merge conflicts for the average developer,
 and prevent them for project managers. In our workflow, you will be working and
 pushing code from a different branch than the one you pull from, so merge
@@ -255,14 +258,18 @@ are groups of commits that represent different version of your code base.
 Branches allow you to develop multiple versions of a software project in
 parallel. We can visulaize code as a stream of commits in a timeline:
 
+```
 A--B--C--D--E--> master
+```
 
 One timeline equals one branch. If we add another branch our code could look
 like this:
 
+```
 A--B---C--G--> master
    \
     D--E--F--> feature-one
+```
 
 In the above tree, the branch "feature-one" branched off of the master branch at
 commit B. "feature-one" has commits A and B, and adds D,E,and F, which are
@@ -274,10 +281,11 @@ feature branch, our code isn't being messed up by other peoples work. Once the
 developer of "feature-one" feels their work is ready to be included in master,
 they can merge "feature-one" into "master":
 
-
+```
 A--B---C--G---H--> master
    \         /
     D--E--F--
+```
 
 Here, commit H is a "merge commit". It doesn't represent new code changes, but
 represents the changes from "feature-one" being merged into the "master" branch.
@@ -289,11 +297,9 @@ make the commit history messy. Further more, having multiple branches means that
 we can keep the master branch in a state that is always working, and only
 completed (hopefully) bug free code is added.
 
-Lets create a branch:
+Lets create a branch: ```git checkout -b carl-branch```
 
-```git checkout -b carl-branch```
-
-```git checkout``` moves you to another branch, the -b flag creates the branch
+```git checkout``` moves you to another branch, and the -b flag creates the branch
 if it doesn't already exist. Replace "carl-branch" with what ever you want.
 Git will output:
 
@@ -371,16 +377,17 @@ bar with the branch you just pushed. Press the "Compare and pull request"
 button. This will bring you to a page to create a pull request. There should be
 two drop down menus: base and compare. For "compare", select the branch you
 made, and for "base" select master (this should be the default). Base is the
-branch you want your changes to be merged __into__. Add a title describing what
+branch you want your changes to be merged _into_. Add a title describing what
 your branch does, and add more descriptions in the comment (These can be bogus
 for this tutorial repo). Click the button to submit the pull request.
 
 Now your code can be reviewed by other members of the team, just in case you
 forgot something. When the rest of the team feels your branch is ready, one of
 the senior members will merge and close your pull request. We hope that this code
-review process provides a valuable learning experiance for __all__ of us, and
+review process provides a valuable learning experiance for _all_ of us, and
 increase the stability of our softare significantly.
 
+### Optional
 For this testing repo however, I will show you how to do your own merges.
 **Don't do this for the rover-software or rover-webui repos**. Github has a
 single-button solution to merge pull requests, but we'll do this from the
