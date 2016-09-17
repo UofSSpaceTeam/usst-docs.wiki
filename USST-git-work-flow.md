@@ -9,15 +9,18 @@ Create an issue on Github for the change you want to make. Assign it to yourself
 <!--- Add pictures --->
 
 ## 2. Make sure your local repository is up to date
-Assuming your repository is clean, checkout the **master** branch and run:
+Assuming your repository is clean and you intend to add new funtionality to the rover software, checkout the **master** branch and run:
 ```git pull```
+
+If you are fixing a bug, update your **dev** branch.
 
 ## 3. Create a new branch to work in.
 From the **master** branch, run
 ```git checkout -b my-branch```
 Use a descriptive name for you branch instead of "my-branch". Use hyphens to
-separate words, and if the issue is relatively small and the branch will be limited to that one issue, start the branch name with
-the issue number (ex: 55-fix-thread-crashing).
+separate words like "arm-communication". 
+If you are just fixing a bug in the dev branch, create your branch from the dev branch instead of master. If the issue is relatively small and the branch will be limited to that one issue, start the branch name with the issue number (ex: 55-fix-thread-crashing).
+
 
 ## 4. Make the desired change, and commit
 Make the necessary changes in your new branch. Add the changes and commit them
@@ -35,8 +38,7 @@ On the rover-software homepage, there should be notification asking if you want
 to create a pull request for the branch you just pushed. If there isn't you can
 go to the branches page on the code tab and click the "New pull request" next to
 your branch. Make sure that your pull request is for merging into the **dev**
-branch, not **master**. Add any comments you think people should know about,
-such as potential issues with merging your changes.
+branch, not **master**. This goes for bug fixes as well as major feature additions. Add any comments you think people should know about, such as potential issues with merging your changes.
 One cool trick to keep in mind for commit messages and pull requests is that you can reference
 Github issues from a commit message. In your commit message includes something
 along the lines of "Fixes #11", "Closes #11", or "Resolves #11". When this
