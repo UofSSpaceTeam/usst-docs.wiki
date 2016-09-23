@@ -7,6 +7,8 @@ complete way to use git, and you can copy and paste the commands to your shell
 keep in mind that we have had issues with some of them in the past, and not all
 of git's features will be accessible.
 
+Windows users can install git here: [https://git-scm.com/download/win](https://git-scm.com/download/win). This comes with both a gui program as well as a "git-bash" program. Use the git-bash program for this tutorial.
+
 -------------------
 
 ## Introduction to Git
