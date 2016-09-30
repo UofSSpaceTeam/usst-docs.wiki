@@ -39,7 +39,7 @@ why the lengthy tutorial. Stick with me, it's not that hard once you learn it :s
 
 
 ## 1. Clone a repository.
-We will be messing around in the [usst-github-testing](https://github.com/UofSSpaceDesignTeam/github-testing.git) repo.
+~~We will be messing around in the [usst-github-testing](https://github.com/UofSSpaceDesignTeam/github-testing.git) repo.~~ It may be easiest to create your own repository. In the upper right hand corner, there is a '+' menu; Click it and select "New Repository".
 On the home page of the repo, there is a button to clone the repo. Copy the URL
 that is displayed when you click it.
 Open a command line prompt and navigate to a directory (folder) that you want to
@@ -230,6 +230,8 @@ bypass passwords altogether. I use the latter method, but it's beyond the scope
 of this tutorial. Talk to me (Carl) if you want to do this and need help.
 
 ## 6. Pull new changes from upstream
+**NOTE: I usually pull first before I push. I used the opposite order for this tutorial to make it flow better.**
+
 As other people push changes to the master branch on Github, you will have to manually
 update your own local copy. This is also simple by running ```git pull```.
 This is actually performing two actions: ```git fetch``` and ```git merge
