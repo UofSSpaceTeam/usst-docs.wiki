@@ -63,7 +63,8 @@ This is the basic process of how changes are made with git:
 The next few steps will explain these in detail
 
 Before we make changes to the code, enter ```git status```.
-The shell should respond with the following:
+The shell should respond with the following (you will get different output if you just created your
+repo, and there is no code on Github yet:
 
 ```
 On branch master
@@ -144,6 +145,16 @@ changes.
 I forget what the third line means, so it's not important. Read the
 official documentation if you're currious :wink:
 
+It is important to note that the -m option allows you to specify a message to you commit.
+Commit messages are important as they summarize the changes you made, letting other developers
+know what is going on without having to read the code line by line. If you forget the -m option,
+git will open up a text editor called vim for you to write a commit message. If you've never used vim,
+look up a basic tutorial (maybe I'll write one later if people want), and just know that you:
+1. Enter Insert mode by pressing the "i" key.
+2. Type your commit message.
+3. Exit Insert mode by pressing the "Escape" key.
+4. Type ```:wq``` and hit Enter/return. 
+
 Enter ```git status``` again and you should get:
 
 ```
@@ -158,7 +169,8 @@ local repo is ahead of the one on Github. We'll fix this after we've made a few
 more changes.
 
 ## 5. Repeat the process
-Lets make a modification to the file we made. The command ```git diff```
+Make a modification to the file we made. It doesn't matter what it is.
+When you're done, the command ```git diff```
 displays the changes that have been made since the last commit. For me it looks
 like:
 
@@ -203,7 +215,7 @@ the files containing them have previously been added to git), and performs a
 commit. I will run the command ```git commit -am "Fix typo and add more text."```
 to commit this change.
 
-## 5. Push your changes upstream.
+## 6. Push your changes upstream.
 Now that we have made some changes, lets get this on Github. This step is easy.
 Simply run ```git push```. This will push the branch you're currently in
 (master) to the remote named "origin". Knowing about how remote repositories
@@ -229,7 +241,7 @@ remember your credentials for a period of time, or set up and use SSH keys to
 bypass passwords altogether. I use the latter method, but it's beyond the scope
 of this tutorial. Talk to me (Carl) if you want to do this and need help.
 
-## 6. Pull new changes from upstream
+## 7. Pull new changes from upstream
 **NOTE: I usually pull first before I push. I used the opposite order for this tutorial to make it flow better.**
 
 As other people push changes to the master branch on Github, you will have to manually
@@ -256,7 +268,7 @@ technically use git without using multiple branches, they are so central to git
 that you'd be crazy not to. That meens that the USST electrical team has been
 crazy for 1.5 years now (or maybe just lazy).
 
-## 7. Branches
+## 8. Branches
 If commits are snapshots representing different iterations of your code, branches
 are groups of commits that represent different version of your code base.
 Branches allow you to develop multiple versions of a software project in
@@ -280,7 +292,7 @@ commit B. "feature-one" has commits A and B, and adds D,E,and F, which are
 exclusive to "feature-one", and are not present in "master". Development
 continued in "master" with commits C and G, which are exclusive to "master", and
 are not present in "feature-one". We now have two versions of the software being
-developed in paralell. This is useful because while we are working on our
+developed in parallel. This is useful because while we are working on our
 feature branch, our code isn't being messed up by other peoples work. Once the
 developer of "feature-one" feels their work is ready to be included in master,
 they can merge "feature-one" into "master":
@@ -294,9 +306,9 @@ A--B---C--G---H--> master
 Here, commit H is a "merge commit". It doesn't represent new code changes, but
 represents the changes from "feature-one" being merged into the "master" branch.
 While conflicts can occur at the merge stage, this typically only happens once
-at the end of the feature developlent so we can deal with any issues all at
+at the end of the feature development so we can deal with any issues all at
 once. If we used one branch that we frequently updated, we could run into conflicts
-multiple times durring development which would distract us from our work and
+multiple times during development which would distract us from our work and
 make the commit history messy. Further more, having multiple branches means that
 we can keep the master branch in a state that is always working, and only
 completed (hopefully) bug free code is added.
@@ -350,10 +362,10 @@ git log --oneline --decorate=short --graph --all
 * fb338f9 Create README.md
 ```
 
-This time, we can see how commits ```ee9975c ``` and ```00332fc ``` branched of
+This time, we can see how commits ```ee9975c ``` and ```00332fc ``` branched off
 of master, while master kept going with ```e886fb2 ```.
 
-## 8. Pull requests
+## 9. Pull requests
 Lets push this branch to Github. Checkout the branch you made with ```git
 checkout carls-branch```, and run ```git push -u origin carls-branch```.
 
@@ -477,7 +489,7 @@ Again, do not do this merge process yourself for repos other than
 github-testing. Senior members and/or team leads will deal with the merging of
 rover code.
 
-## 9. Next steps
+## 10. Next steps
 Read the official documentation to learn how to delete the branch you created,
 as it's safely merged with master and is not needed anymore. Now that you know
 how to use git, read our [USST workflow](https://github.com/UofSSpaceDesignTeam/rover-software/wiki/USST-git-work-flow).
