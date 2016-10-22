@@ -53,6 +53,10 @@ This will create a __local__ version of the github-testing repo on your
 computer. Changes made on your computer will not be seen by other people until
 you "push " them to Github (more on that later).
 
+After you have the repo cloned, move into that directory/folder by typing:
+
+```cd <name-of-repo> ```
+
 ## 2. Make changes to the code.
 This is the basic process of how changes are made with git:
 - Make changes with text editor/IDE.
@@ -400,8 +404,8 @@ for this tutorial repo). Click the button to submit the pull request.
 Now your code can be reviewed by other members of the team, just in case you
 forgot something. When the rest of the team feels your branch is ready, one of
 the senior members will merge and close your pull request. We hope that this code
-review process provides a valuable learning experiance for _all_ of us, and
-increase the stability of our softare significantly.
+review process provides a valuable learning experience for _all_ of us, and
+increase the stability of our software significantly.
 
 ### Optional
 For this testing repo however, I will show you how to do your own merges.
@@ -479,7 +483,7 @@ On the Github page, go to the Graphs/Network tab. You should see your branch
 merging at the right-most end. Thats it, you've successfully created a branch
 and merged it in git! This tutorial used the instructions that Github shows to
 merge from the command line, and there definately other ways of doing it. One
-anoyance about this method is the unnecissary "merge commits": Two for each
+annoyance about this method is the unnecessary "merge commits": Two for each
 time we merge. There are methods such as rebasing that prevent these commits, to
 create a nice clean git history. They can mess things up if not used properly
 however, so I did not show them here. You could also skip the first step where you
