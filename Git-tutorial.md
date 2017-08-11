@@ -119,7 +119,7 @@ nothing added to commit but untracked files present (use "git add" to track)
 
 git realises that you made a new file, but have not added it to be tracked by
 git. As the git output states, we can use "git add" to tell git to track it.
-Enter ```git add <name of file>``` replacing <name of file> with the name of the
+Enter ```git add <name of file>``` replacing `<name of file>` with the name of the
 file you created in the previous step.
 Entering ```git status``` should now output:
 
