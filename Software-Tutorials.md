@@ -1,4 +1,4 @@
 Here are some links to tutorials on the Software systems.
 
 ### [Git Tutorial](https://github.com/UofSSpaceTeam/usst-docs/wiki/Git-tutorial)
-### VESC
+### [VESC](https://github.com/UofSSpaceTeam/usst-docs/wiki/VESC-Communication)
