@@ -1,1 +1,5 @@
-Thanks for visiting the University of Saskatchewan Space Design Team! To get started check out [Getting Started with USST](https://github.com/UofSSpaceDesignTeam/usst-docs/wiki/Getting-Started-with-USST).
+[Home](https://github.com/UofSSpaceTeam/usst-docs/wiki)
+- [Electrical](https://github.com/UofSSpaceTeam/usst-docs/wiki/Electrical)
+- [Software](https://github.com/UofSSpaceTeam/usst-docs/wiki/Software)
+- Mechanical
+- Software
