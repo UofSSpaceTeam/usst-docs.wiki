@@ -5,5 +5,5 @@ Follow these links to see more detailed information on the sections of the team:
 ## [General Info](https://github.com/UofSSpaceTeam/usst-docs/wiki/General-Info)
 ## [Electrical](https://github.com/UofSSpaceTeam/usst-docs/wiki/Electrical)
 ## [Software](https://github.com/UofSSpaceTeam/usst-docs/wiki/Software)
-## Mechanical
+## [Mechanical](https://github.com/UofSSpaceTeam/usst-docs/wiki/Mechanical)
 ## Science
