@@ -1,7 +1,3 @@
----
-title: VESC communication
-layout: page
----
 
 
 We are using Benjamin Vedder's brushless DC motor controller to control
