@@ -1,4 +1,3 @@
-# Electrical
 
 This is the main page for electrical systems.
 TODO(OCT 2017): Add pages and make links to them
