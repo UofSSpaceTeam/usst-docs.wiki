@@ -3,7 +3,19 @@ Welcome to the usst-docs wiki! If you're new, check out [Getting Started](https:
 Follow these links to see more detailed information on the sections of the team:
 
 ## [General Info](https://github.com/UofSSpaceTeam/usst-docs/wiki/General-Info)
+- [Getting Started](https://github.com/UofSSpaceTeam/usst-docs/wiki/Getting-Started-with-USST)
+- [Github-Slack Integration](https://github.com/UofSSpaceTeam/usst-docs/wiki/Slack-Github-integration)
 ## [Electrical](https://github.com/UofSSpaceTeam/usst-docs/wiki/Electrical)
+- Datasheets
+- Where do I find stuff?
+- [System Overview](https://github.com/UofSSpaceTeam/usst-docs/wiki/Electrical-System-Overview)
+- Tutorials
+- Specifications and measurements
 ## [Software](https://github.com/UofSSpaceTeam/usst-docs/wiki/Software)
+- Where to find stuff
+- [Workflow](https://github.com/UofSSpaceTeam/usst-docs/wiki/USST-git-work-flow)
+- System Overview
+- [Tutorials](https://github.com/UofSSpaceTeam/usst-docs/wiki/Software-Tutorials)
 ## [Mechanical](https://github.com/UofSSpaceTeam/usst-docs/wiki/Mechanical)
+- [System Overview](https://github.com/UofSSpaceTeam/usst-docs/wiki/Mechanical-System-Specification)
 ## Science
