@@ -4,6 +4,6 @@ Here is where links to all the software stuff is.
 TODO (OCT 2017): Make more pages and link to them.
 
 - Where to find stuff
-- Workflow
+- [Workflow](https://github.com/UofSSpaceTeam/usst-docs/wiki/USST-git-work-flow)
 - System Overview
-- Tutorials
+- [Tutorials](https://github.com/UofSSpaceTeam/usst-docs/wiki/Software-Tutorials)
