@@ -6,4 +6,4 @@
   - [Workflow](https://github.com/UofSSpaceTeam/usst-docs/wiki/USST-git-work-flow)
   - [Tutorials](https://github.com/UofSSpaceTeam/usst-docs/wiki/Software-Tutorials)
 - [Mechanical](https://github.com/UofSSpaceTeam/usst-docs/wiki/Mechanical)
-- Science
+- [Science](https://github.com/UofSSpaceTeam/usst-docs/wiki/Science)
