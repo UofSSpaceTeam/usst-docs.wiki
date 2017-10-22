@@ -1,4 +1,4 @@
-### Under Construction
+### ~Under Construction~ and outdated
 This page is currently being created. Feel free to edit it for any information that is needed.
 
 # About
