@@ -18,4 +18,4 @@ Follow these links to see more detailed information on the sections of the team:
 - [Tutorials](https://github.com/UofSSpaceTeam/usst-docs/wiki/Software-Tutorials)
 ## [Mechanical](https://github.com/UofSSpaceTeam/usst-docs/wiki/Mechanical)
 - [System Overview](https://github.com/UofSSpaceTeam/usst-docs/wiki/Mechanical-System-Specification)
-## Science
+## [Science](https://github.com/UofSSpaceTeam/usst-docs/wiki/Science)
