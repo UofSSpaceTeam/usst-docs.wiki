@@ -1,7 +1,3 @@
----
-title: Software Getting Started
-layout: page
----
 
 Here are some things to know about if you're new to programming.
 There are quite a few things you will need to learn, but if work
@@ -126,5 +122,5 @@ Once you are comfortable with using git, go [here](gitworkflow) to learn out git
 (currently only really used for roveberrypy).
 
 ## Rover Frameworks
-The [home](/) page has links to all the documentation for each software project we
+The [Software wiki page](https://github.com/UofSSpaceTeam/usst-docs/wiki/Software) has links to all the documentation for each software project we
 are working on.
