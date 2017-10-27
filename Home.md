@@ -14,7 +14,7 @@ Follow these links to see more detailed information on the sections of the team:
 ## [Software](https://github.com/UofSSpaceTeam/usst-docs/wiki/Software)
 - Where to find stuff
 - [Workflow](https://github.com/UofSSpaceTeam/usst-docs/wiki/USST-git-work-flow)
-- System Overview
+- [System Overview](https://github.com/UofSSpaceTeam/usst-docs/wiki/Software-System-Overview)
 - [Tutorials](https://github.com/UofSSpaceTeam/usst-docs/wiki/Software-Tutorials)
 ## [Mechanical](https://github.com/UofSSpaceTeam/usst-docs/wiki/Mechanical)
 - [System Overview](https://github.com/UofSSpaceTeam/usst-docs/wiki/Mechanical-System-Specification)
