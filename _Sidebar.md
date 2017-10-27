@@ -3,6 +3,7 @@
 - [Electrical](https://github.com/UofSSpaceTeam/usst-docs/wiki/Electrical)
   - [Overview](https://github.com/UofSSpaceTeam/usst-docs/wiki/Electrical-System-Overview)
 - [Software](https://github.com/UofSSpaceTeam/usst-docs/wiki/Software)
+  - [Overview](https://github.com/UofSSpaceTeam/usst-docs/wiki/Software-System-Overview)
   - [Workflow](https://github.com/UofSSpaceTeam/usst-docs/wiki/USST-git-work-flow)
   - [Tutorials](https://github.com/UofSSpaceTeam/usst-docs/wiki/Software-Tutorials)
 - [Mechanical](https://github.com/UofSSpaceTeam/usst-docs/wiki/Mechanical)
