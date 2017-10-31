@@ -12,7 +12,7 @@ Follow these links to see more detailed information on the sections of the team:
 - Tutorials
 - Specifications and measurements
 ## [Software](https://github.com/UofSSpaceTeam/usst-docs/wiki/Software)
-- Where to find stuff
+- [Where to find stuff](https://github.com/UofSSpaceTeam/usst-docs/wiki/Software-repository-locations)
 - [Workflow](https://github.com/UofSSpaceTeam/usst-docs/wiki/USST-git-work-flow)
 - [System Overview](https://github.com/UofSSpaceTeam/usst-docs/wiki/Software-System-Overview)
 - [Tutorials](https://github.com/UofSSpaceTeam/usst-docs/wiki/Software-Tutorials)
