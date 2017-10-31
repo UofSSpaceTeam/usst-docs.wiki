@@ -1,7 +1,7 @@
 ## DC Current Measurements (Oct 31st 2017)
  - When powered on but stationary: ~ 0.7A
  - When driving straight on flat ground: ~ 10A
- - When steering/skidding on flat grounf: ~ 24A
+ - When steering/skidding on flat ground: ~ 24A
  - When climbing: Max value of ~42A
 
 Note: Not all of the rover's main functions were active during this test (video streaming, etc)
