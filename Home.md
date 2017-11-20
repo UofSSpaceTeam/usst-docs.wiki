@@ -6,11 +6,11 @@ Follow these links to see more detailed information on the sections of the team:
 - [Getting Started](https://github.com/UofSSpaceTeam/usst-docs/wiki/Getting-Started-with-USST)
 - [Github-Slack Integration](https://github.com/UofSSpaceTeam/usst-docs/wiki/Slack-Github-integration)
 ## [Electrical](https://github.com/UofSSpaceTeam/usst-docs/wiki/Electrical)
-- Datasheets
+- [Datasheets](https://github.com/UofSSpaceTeam/usst-docs/wiki/Datasheets)
 - Where do I find stuff?
 - [System Overview](https://github.com/UofSSpaceTeam/usst-docs/wiki/Electrical-System-Overview)
 - Tutorials
-- Specifications and measurements
+- [Sications and measurements](https://github.com/UofSSpaceTeam/usst-docs/wiki/Specifications-and-measurements)
 ## [Software](https://github.com/UofSSpaceTeam/usst-docs/wiki/Software)
 - [Where to find stuff](https://github.com/UofSSpaceTeam/usst-docs/wiki/Software-repository-locations)
 - [Workflow](https://github.com/UofSSpaceTeam/usst-docs/wiki/USST-git-work-flow)
