@@ -4,10 +4,10 @@ There are quite a few things you will need to learn, but if work
 on one thing at a time, it should be fairly managable.
 
 I would recommend learning things in the following order:
-1. A programming language (Python C++, or JavaScript)
-2. Unix command line (recomended, but not manditory)
-3. Git & Github
-4. Rover frameworks (Roveberrypy, VESC message protocol, etc)
+1. A programming language (Python, C++, or JavaScript)
+1. Git & Github
+1. Rover frameworks (Roveberrypy, VESC message protocol, etc)
+1. Unix command line (recomended, but not manditory)
 
 For programming languages, we primarily use Python and C/C++
 as well as JavaScript for the web user interface.
@@ -64,24 +64,13 @@ It is free and [open source](https://github.com/Microsoft/vscode). A great alter
 - [Atom](https://atom.io/). Looks pretty like Sublime Text, but is totally free.
 Has a built in package manager, multi pane editing, and is highly themable with css/java script.
 Powered by the Electron framework.
-- [Neovim](https://neovim.io/). Though I would definately not recomend it to everyone right out of the gate,
-I (Carl) am an avid fan of the Vim text editor. It has a steep learning curve,
-but once you learn this modal text editor, you won't look back. Neovim is the most current iteration
-of the Vim/Vi text editor, and is a complete refactoring of the vim code base,
-and adds support for asynchronous plugins in many different languages. Don't use the original Vi;
-It's old and lacks too many features to be viable compeditor to the editors mentioned above.
-Neovim can also be embeded in other text editors such as Atom, so you can have a powerfull front end/ui,
-as well as a powerfull modal backend for text manipulation. Talk to Carl if you're interested in Vim.
-- [Emacs](https://www.gnu.org/software/emacs/). Like my vim recomendation, Emacs if a very powerfull
-but very difficult to use text editor. In fact, I suspect it is the most powerfull of all text editors,
-but I haven't used it much. There is a saying about emacs that you start the day by opening emacs,
-and you don't leave it untill the day is done. Everything can be done from emacs, and I wouldn't be
-surprised if someone has made an internet browser that runs in it. Try it if you want, but you'll be on your own!
+- [Neovim](https://neovim.io/). Next generation of the Vim/Vi text editor. You should use Vim. It's pretty great.
+- [Emacs](https://www.gnu.org/software/emacs/). It's also pretty great. You can do everything in emacs. The hotkeys will kill your hands though, so you should use vim :trollface:. Or use [Evil](https://www.emacswiki.org/emacs/Evil)
 
 
 The last two may be fun to learn as a side project, but you will likely find yourself more productive
 to start with the first few. IDE's such as Eclipse, Codeblocks, Visual Studio are also fine,
-Just make sure you don't commit hidden project files to git.
+*Just make sure you don't commit hidden project files to git.*
 
 ## Unix CLI
 While this isn't a hard requirement, I recomend that you become familiar with the command line interface(CLI).
@@ -93,7 +82,7 @@ If you're on Mac, the Terminal program is a native Unix CLI interface. Linux use
 be at least familiar with how to get to the command line in their distribution.
 Windows is not a Unix based operating system, but there are quite a few work arounds.
 The build in command prompt is simmilar, but not the same. If you have Windows 10,
-probably the best solution to use is Bash on Windows, or the Linux Subsystem for Windows.
+probably the best solution to use is Bash on Windows, or the Windows Subsystem for Linux.
 [Here](https://msdn.microsoft.com/en-us/commandline/wsl/about) is how to get started.
 
 Another option that has been around for a while is [Cygwin](https://www.cygwin.com/).
@@ -116,10 +105,9 @@ to plan out and write. For now, here are some resources:
 
 
 ## Version control
-You will also need to know how to use Git. [Here](gittutorial) is a page on
+You will also need to know how to use Git. [Here](https://github.com/UofSSpaceTeam/usst-docs/wiki/Git-tutorial) is a page on
 getting started with git.
-Once you are comfortable with using git, go [here](gitworkflow) to learn out git workflow
-(currently only really used for roveberrypy).
+Once you are comfortable with using git, go [here](https://github.com/UofSSpaceTeam/usst-docs/wiki/USST-git-work-flow) to learn out git workflow
 
 ## Rover Frameworks
 The [Software wiki page](https://github.com/UofSSpaceTeam/usst-docs/wiki/Software) has links to all the documentation for each software project we
