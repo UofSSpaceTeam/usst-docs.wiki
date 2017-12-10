@@ -5,6 +5,7 @@ Follow these links to see more detailed information on the sections of the team:
 ## [General Info](https://github.com/UofSSpaceTeam/usst-docs/wiki/General-Info)
 - [Getting Started](https://github.com/UofSSpaceTeam/usst-docs/wiki/Getting-Started-with-USST)
 - [Github-Slack Integration](https://github.com/UofSSpaceTeam/usst-docs/wiki/Slack-Github-integration)
+- [Home of Our Secondary Docs Page](https://usstdocs.herokuapp.com/)
 ## [Electrical](https://github.com/UofSSpaceTeam/usst-docs/wiki/Electrical)
 - [Datasheets](https://github.com/UofSSpaceTeam/usst-docs/wiki/Datasheets)
 - Where do I find stuff?
