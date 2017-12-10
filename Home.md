@@ -9,7 +9,7 @@ Follow these links to see more detailed information on the sections of the team:
 - [Datasheets](https://github.com/UofSSpaceTeam/usst-docs/wiki/Datasheets)
 - Where do I find stuff?
 - [System Overview](https://github.com/UofSSpaceTeam/usst-docs/wiki/Electrical-System-Overview)
-- Tutorials
+- [Tutorials](https://github.com/UofSSpaceTeam/usst-docs/wiki/Electrical-Tutorials)
 - [Specifations and measurements](https://github.com/UofSSpaceTeam/usst-docs/wiki/Specifications-and-measurements)
 ## [Software](https://github.com/UofSSpaceTeam/usst-docs/wiki/Software)
 - [Where to find stuff](https://github.com/UofSSpaceTeam/usst-docs/wiki/Software-repository-locations)
