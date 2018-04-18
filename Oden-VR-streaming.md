@@ -1,5 +1,8 @@
 Here are the steps to get the video-sphere working:
 
+Installing gstreamer:
+`sudo apt install gstreamer1.0-tools gstreamer1.0-plugins-bad gstreamer1.0-plugins-base`
+
 Assumptions:
 - Camera streaming script on the Pi auto starts and sends video over udp to 3.3.3.33
 
