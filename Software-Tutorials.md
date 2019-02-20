@@ -7,7 +7,7 @@
 
 ### Tutorials on setting up and testing certain parts of the rover:
 
-#### [Setting Up Motors Part 1: Modifying and Uploading VESC Firmware](https://github.com/UofSSpaceTeam/usst-docs/wiki/Updating-and-modifying-VESC-firmware)
+#### [Setting Up Motors Part 1: Modifying and Uploading VESC Firmware](https://github.com/UofSSpaceTeam/usst-docs/wiki/Setting-Up-BLDC-Motors-Part-1:-Updating-and-Modifying-VESC-Firmware)
 #### [Setting Up BLDC Motors Part 2: Testing VESC controlled BLDC Motors](https://github.com/UofSSpaceTeam/usst-docs/wiki/Setting-Up-BLDC-Motors-Part-2:-Testing-VESC-controlled-BLDC-Motors)
 
 
