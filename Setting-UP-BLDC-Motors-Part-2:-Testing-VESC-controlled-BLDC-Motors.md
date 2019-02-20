@@ -1,5 +1,3 @@
-## __Testing BLDC motor control__
-
 ### __Testing for Hall Effect Sensors__
 
 - These sensors are not essential, but it is good to know if they are working.
