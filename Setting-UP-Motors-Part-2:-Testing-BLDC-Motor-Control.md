@@ -1,0 +1,30 @@
+## __Testing BLDC motor control__
+
+### __Testing for Hall Effect Sensors__
+
+- These sensors are not essential, but it is good to know if they are working.
+- After reading configuration, go to BLDC tab and switch to `Sensored` mode to see if the hall sensors are present. 
+Then on the __Test Configuration__ window (near bottom), change the input current to 3.00A. (6.00A is the default which is fine but 3.00A will mean the test is faster and is safer if something goes wrong)
+- Select __Start__ and the motor will execute its test procedure. Three things could happen.
+  1. Wheel spins normally, Hall sensors are detected and working, you get their values in a list in the small terminal window next to the start button.
+  2. Wheel spins normally, no hall sensors. Proceed to testing __Uncensored mode__
+  3. Wheel tries to spin but locks up. You will get something like `test failed` in the terminal output. No big deal, not worth it to try again. Proceed to testing __Uncensored Mode__.
+
+### __Testing Sensored mode__
+- Go to rpm setting and test at 1000, 2000, 3000 rpm. If wheel spins normally. You’re good to go
+
+### __Testing Uncensored mode__
+- Change the radio button at the top left of the BLDC tab to __Uncensored mode__
+Same procedure as testing __Sensored mode__
+	
+If you ever want to revert your changes to the last saved configuration, just __Read Configuration__ again.
+__Once you have a functioning configuration, write (save) configuration.__
+
+
+### __Testing drive control through `rover-processes`__
+
+- Make sure the joystick into the linux pc
+- Navigate to the `rover-processes` directory
+- Open up main.py and check that `USB-manager.py`, `Printer.py`, `JoystickProcess.py`, and `Drive-Process.py` lines are all uncommented
+  - `main.py` is a script that calls all the uncommented processes in that list to run.
+- Run the `main.py` script using `python3 main.py` command.
