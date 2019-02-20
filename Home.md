@@ -2,6 +2,8 @@ Welcome to the usst-docs wiki! If you're new, check out [Getting Started](https:
 
 Follow these links to see more detailed information on the sections of the team:
 
+Alternatively, you can navigate using the 'Pages' tab to see a list of all the documentation pages in this wiki.
+
 ## [General Info](https://github.com/UofSSpaceTeam/usst-docs/wiki/General-Info)
 - [Getting Started](https://github.com/UofSSpaceTeam/usst-docs/wiki/Getting-Started-with-USST)
 - [Github-Slack Integration](https://github.com/UofSSpaceTeam/usst-docs/wiki/Slack-Github-integration)
