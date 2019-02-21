@@ -2,9 +2,10 @@
 
 - These sensors are not essential, but it is good to know if they are working.
 - After reading configuration, go to BLDC tab and switch to `Sensored` mode to see if the hall sensors are present. 
-Then on the __Test Configuration__ window (near bottom), change the input current to 3.00A. (6.00A is the default which is fine but 3.00A will mean the test is faster and is safer if something goes wrong)
-- Select __Start__ and the motor will execute its test procedure. Three things could happen.
+Then on the __Detect Parameters__ window (near bottom), change the input current to 3.00A. (6.00A is the default which is fine but 3.00A will mean the test is faster and is safer if something goes wrong)
+- Select __Start detection__ and the motor will execute its test procedure. Three things could happen.
   1. Wheel spins normally, Hall sensors are detected and working, you get their values in a list in the small terminal window next to the start button.
+      - Click __Apply__ button to save the values.
   2. Wheel spins normally, no hall sensors. Proceed to testing __Uncensored mode__
   3. Wheel tries to spin but locks up. You will get something like `test failed` in the terminal output. No big deal, not worth it to try again. Proceed to testing __Uncensored Mode__.
 
