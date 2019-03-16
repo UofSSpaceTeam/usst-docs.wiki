@@ -1,3 +1,10 @@
+### __Opening the BLDC tool__
+
+- cd into `bldc` directory, then `./BLDC_Tool` command to open
+  - if the `BLDC_Tool` name written here is wrong, `ls` to see all files in the directory, the tool should have a fairly obvious name and be a `.exe` file type
+  - `./` is essentially the 'run' command are far as I know
+  - I think the `BLDC_Tool` name is co
+
 ### __Testing for Hall Effect Sensors__
 
 - These sensors are not essential, but it is good to know if they are working.
