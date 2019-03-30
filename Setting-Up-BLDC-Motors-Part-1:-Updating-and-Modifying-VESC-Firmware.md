@@ -6,8 +6,8 @@
 
 __Firmware Changes__
 
-- Make changes to the commands.c file as needed (using your text editor of choice).
-    - When making this I was simply changing the `sub` variable (around line 124), this was added by USST to be appended 
+- Make changes to the `commands.c` file as needed (if you're stuck with vi, here's all the commands you'll need: http://rcsg-gsir.imsb-dsgi.nrc-cnrc.gc.ca/documents/basic/node168.html), which is in the .`bldc` directory.
+    - When making this I was simply changing the `sub` variable (around line 126), this was added by USST to be appended 
 on the end of the sent packet in the case of `COMM_GET_SUBSCRIBED` being the value received.
     - Exit text editor and use the `make` command to compile the firmware binary.
         - `make` is an incremental build system, plenty of tutorials can be found online and it should be covered in CMPT 214: https://www.gnu.org/software/make/.
@@ -24,7 +24,7 @@ Look to the last directory name listed when you compile and that is where the fi
 __Uploading the Firmware__
 
 - Power to the vesc of interest.
-- Open bldc tool, connect (top right, says something like VESC - ttyACM0 (number at the end may be different depending on the port I think).
+- Open bldc tool which is in the `bldc-tool` directory using ./BLDC_Tool (in general (./<name> to run a scirpt/program). Connect to the vesc of interest (top right, says something like VESC - ttyACM0 (number at the end may be different depending on the port I think).
 - Go to firmware tab, choose path (directory where your binary is stored, which was given to you when you compiled, then upload
 - BLDC_tool might crash once the upload is complete. This is a normal annoying glitch.
 - Open the tool again, and read configuration (bottom left, check current config on VESC), if not BLDC, set it to BLDC
