@@ -21,5 +21,15 @@ network={
   phase2="auth=MSCHAPV2"
 }
 Generate the hash with echo -n YOUR_PASSWORD | iconv -t utf16le | openssl md4
-At this point, assuming a ethernet connection is also present, the second default route will prevent you from accessing the internet
+
+At this point, assuming a ethernet connection is also present, the second default route will prevent you from accessing the internet. To fix this, add a line with 'nogateway' to the 'interface eth0' section of /etc/dhcpcd.conf
+
+### Pi as a router Setup
+This allows the the raspberry pi to connect to an external wifi network, and run as a router, supplying internet and dhcp addresses to the network connected to the ethernet port. A second pi can act as a wifi AP, allowing devices to connect to this router through it
+
+
+sudo apt-get install dnsmasq
+
+
+Enable ip forwarding - In /etc/sysctl.conf, uncoment the line containing 'net.ipv4.ip_forward=1'  Force the setting to take effect immediately with sudo sh -c "echo 1 > /proc/sys/net/ipv4/ip_forward"
 
