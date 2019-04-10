@@ -52,17 +52,19 @@ sudo iptables -A FORWARD -i wlan0 -o eth0 -m state --state RELATED,ESTABLISHED -
 sudo iptables -A FORWARD -i eth0 -o wlan0 -j ACCEPT
 ```
 Use this command to save the current iptables rules - `sudo sh -c "iptables-save > /etc/iptables.rules"` and add this line to `/etc/rc.local` to load them on startup - `iptables-restore < /etc/iptables.rules`
+
 ### DHCP Server
-sudo apt-get install isc-dhcp-server
-In /etc/dhcp/dhcpd.conf
+Install required package with `sudo apt install isc-dhcp-server`  
+Add section to `/etc/dhcp/dhcpd.conf`
+```
 subnet 10.0.0.0 netmask 255.255.255.0 {
-    range 10.0.0.100 10.0.0.199;
-    option routers 10.0.0.6;
-    option broadcast-address 10.0.0.255;
-    option domain-name-servers 8.8.8.8;
+   range 10.0.0.100 10.0.0.199;
+   option routers 10.0.0.6;
+   option broadcast-address 10.0.0.255;
+   option domain-name-servers 8.8.8.8;
 }
-Add interface eth0 to interfaces in /etc/default/isc-dhcp-server
-like so - INTERFACESv4="eth0"
+```
+In `/etc/default/isc-dhcp-server`, replace `INTERFACESv4=""` with `INTERFACESv4="eth0"`
 
 ### Camera Feed
 ...
@@ -100,11 +102,14 @@ sudo update-rc.d hostapd enable
 sudo systemctl unmask hostapd.service
 sudo service hostapd start
 ```
-
-config /etc/dhcpcd.conf, /etc/network/interfaces
-
-
-
-
+Configure the network bridge. In `/etc/dhcpcd.conf` add a section containing the following:
+```
+...
+```
+And in `/etc/network/interfaces`, add
+```
+...
+```
+And reboot the board
 ### Camera Feed
 Setup is same as front camera.
