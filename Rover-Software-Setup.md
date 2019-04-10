@@ -1,12 +1,21 @@
 ## IPs
 The network uses addresses in the range 10.0.0.0/24.  
-Primary Raspberry pi - 10.0.0.5  
-Secondary Raspberry pi - 10.0.0.6  
+First Raspberry pi - 10.0.0.6  
+Second Raspberry pi - 10.0.0.5  
 DHCP Range - 10.0.0.100-199  
+Default Gateway - First Raspberry pi - 10.0.0.6  
 
-# Primary Raspberry pi setup
-This pi acts as an internet router, granting devices on the network access to the university WiFi. It also provides DHCP, and the front camera feed.
-
+# First Raspberry pi setup
+This pi acts as an internet router, granting devices on the network access to the university WiFi. It also provides DHCP, and the front camera feed. Currently running newest version of Raspbian Lite (Stretch, 4.14, April 2019)
+### Network setup
+Add this to `/etc/dhcpcd.conf`
+```
+interface eth0
+static ip_address=10.0.0.6/24
+static routers=10.0.0.6
+static domain_name_servers=8.8.8.8
+nogateway
+```
 ### Wifi connection to internet
 List wifi conections with `sudo iwlist wlan0 scan | less`  
 Add the connection profile in this file - `/etc/wpa_supplicant/wpa_supplicant.conf`
@@ -31,8 +40,6 @@ network={
 ```
 Generate the hash with `echo -n YOUR_PASSWORD | iconv -t utf16le | openssl md4` This means that your password isn't stored in plaintext, but md4 isn't a very good hash, so it's not that secure.
 
-At this point, assuming a ethernet connection is also present, the second default route will prevent you from accessing the internet. To fix this, add a line with `nogateway` to the `interface eth0` section of `/etc/dhcpcd.conf`
-
 ### Router Setup
 This allows the the raspberry pi to connect to an external wifi network, and run as a router, supplying internet and dhcp addresses to the network connected to the ethernet port. It does not host a wifi network, that is handled by the second pi.
 
@@ -44,13 +51,23 @@ sudo iptables -t nat -A POSTROUTING -o wlan0 -j MASQUERADE
 sudo iptables -A FORWARD -i wlan0 -o eth0 -m state --state RELATED,ESTABLISHED -j ACCEPT  
 sudo iptables -A FORWARD -i eth0 -o wlan0 -j ACCEPT
 ```
-Use this command to save the current iptables rules - `sudo sh -c "iptables-save > /etc/iptables.rules"` and add this line to the end of `/etc/network/interfaces` to load them on startup - `up iptables-restore < /etc/iptables.ipv4.nat`
+Use this command to save the current iptables rules - `sudo sh -c "iptables-save > /etc/iptables.rules"` and add this line to `/etc/rc.local` to load them on startup - `iptables-restore < /etc/iptables.rules`
 ### DHCP Server
-sudo apt-get install dnsmasq
+sudo apt-get install isc-dhcp-server
+In /etc/dhcp/dhcpd.conf
+subnet 10.0.0.0 netmask 255.255.255.0 {
+    range 10.0.0.100 10.0.0.199;
+    option routers 10.0.0.6;
+    option broadcast-address 10.0.0.255;
+    option domain-name-servers 8.8.8.8;
+}
+Add interface eth0 to interfaces in /etc/default/isc-dhcp-server
+like so - INTERFACESv4="eth0"
+
 ### Camera Feed
 ...
-# Secondary Raspberry Pi Setup
-This hosts a WiFi hotspot, as well as the rear camera feed
+# Second Raspberry Pi Setup
+This hosts a WiFi hotspot, as well as the rear camera feed.  Currently running newest version of Raspbian Lite (Stretch, 4.14, April 2019)
 ### Wifi access point
 
 ### Camera Feed
