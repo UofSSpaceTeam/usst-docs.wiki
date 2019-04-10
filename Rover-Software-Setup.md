@@ -109,6 +109,8 @@ sudo apt-get install bridge-utils
 set ip forwarding
 config /etc/dhcpcd.conf, /etc/network/interfaces
 
+Wifi is RoverLAN, roverpassword
+
 
 ### Camera Feed
 Setup is same as front camera.
