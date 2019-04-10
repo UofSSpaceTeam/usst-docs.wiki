@@ -79,7 +79,7 @@ Install the required packages - `sudo apt-get install hostapd bridge-utils`
 
 Enable ip forwarding - In `/etc/sysctl.conf`, uncoment the line containing `net.ipv4.ip_forward=1`  Force the setting to take effect immediately with `sudo sh -c "echo 1 > /proc/sys/net/ipv4/ip_forward"`
 
-Add the following contents to `/etc/hostapd/hostapd.conf` (New file)
+Create a file named `/etc/hostapd/hostapd.conf` with the following contents
 ```
 interface=wlan0
 bridge=br0
