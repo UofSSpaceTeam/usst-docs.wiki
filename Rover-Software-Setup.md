@@ -66,7 +66,8 @@ subnet 10.0.0.0 netmask 255.255.255.0 {
    option domain-name-servers 8.8.8.8;
 }
 ```
-In `/etc/default/isc-dhcp-server`, replace `INTERFACESv4=""` with `INTERFACESv4="eth0"`
+In `/etc/default/isc-dhcp-server`, replace `INTERFACESv4=""` with `INTERFACESv4="eth0"`  
+DHCP leases can be viewed in this file - `/var/lib/dhcp/dhcpd.leases`
 
 ### Camera Feed
 ...
