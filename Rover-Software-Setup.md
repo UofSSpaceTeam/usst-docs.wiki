@@ -68,14 +68,14 @@ like so - INTERFACESv4="eth0"
 ...
 # Second Raspberry Pi Setup
 This hosts a WiFi hotspot, as well as the rear camera feed.  Currently running newest version of Raspbian Lite (Stretch, 4.14, April 2019)
-### Network setup
-edit dhcpcd.conf, set static 10.0.0.5
+
 ### Wifi access point
-sudo apt-get install hostapd
+Install the required packages - `sudo apt-get install hostapd bridge-utils`
 
-sudo nano /etc/hostapd/hostapd.conf
-This should create a brand new file. Type in this:
+Enable ip forwarding - In `/etc/sysctl.conf`, uncoment the line containing `net.ipv4.ip_forward=1`  Force the setting to take effect immediately with `sudo sh -c "echo 1 > /proc/sys/net/ipv4/ip_forward"`
 
+Add the following contents to `/etc/hostapd/hostapd.conf` (New file)
+```
 interface=wlan0
 bridge=br0
 hw_mode=g
@@ -88,28 +88,22 @@ wpa=2
 wpa_key_mgmt=WPA-PSK
 wpa_pairwise=TKIP
 rsn_pairwise=CCMP
-ssid=NETWORK
-wpa_passphrase=PASSWORD
+ssid=YOUR_SSID
+wpa_passphrase=YOUR_PASSWORD
+```
+Currently using SSID of `RoverLAN` with password `roverpassword`
 
-Note that where I have “NETWORK” and “PASSWORD,” you should come up with your own names. This is how you’ll join the Pi’s network from other devices.
-
-We still have to show the system the location of the configuration file:
-
-sudo nano /etc/default/hostapd
-In this file, track down the line that says #DAEMON_CONF=”” – delete that # and put the path to our config file in the quotes, so that it looks like this:
-
-DAEMON_CONF="/etc/hostapd/hostapd.conf"
-
-
- sudo update-rc.d hostapd enable
-systemctl unmask hostapd.service
+Now edit `/etc/default/hostapd`. Replace `#DAEMON_CONF=””` with `DAEMON_CONF="/etc/hostapd/hostapd.conf"`
+Run the following commands to launch hostapd
+```
+sudo update-rc.d hostapd enable
+sudo systemctl unmask hostapd.service
 sudo service hostapd start
+```
 
-sudo apt-get install bridge-utils
-set ip forwarding
 config /etc/dhcpcd.conf, /etc/network/interfaces
 
-Wifi is RoverLAN, roverpassword
+
 
 
 ### Camera Feed
