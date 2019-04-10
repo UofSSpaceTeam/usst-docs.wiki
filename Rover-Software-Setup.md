@@ -68,7 +68,47 @@ like so - INTERFACESv4="eth0"
 ...
 # Second Raspberry Pi Setup
 This hosts a WiFi hotspot, as well as the rear camera feed.  Currently running newest version of Raspbian Lite (Stretch, 4.14, April 2019)
+### Network setup
+edit dhcpcd.conf, set static 10.0.0.5
 ### Wifi access point
+sudo apt-get install hostapd
+
+sudo nano /etc/hostapd/hostapd.conf
+This should create a brand new file. Type in this:
+
+interface=wlan0
+bridge=br0
+hw_mode=g
+channel=7
+wmm_enabled=0
+macaddr_acl=0
+auth_algs=1
+ignore_broadcast_ssid=0
+wpa=2
+wpa_key_mgmt=WPA-PSK
+wpa_pairwise=TKIP
+rsn_pairwise=CCMP
+ssid=NETWORK
+wpa_passphrase=PASSWORD
+
+Note that where I have “NETWORK” and “PASSWORD,” you should come up with your own names. This is how you’ll join the Pi’s network from other devices.
+
+We still have to show the system the location of the configuration file:
+
+sudo nano /etc/default/hostapd
+In this file, track down the line that says #DAEMON_CONF=”” – delete that # and put the path to our config file in the quotes, so that it looks like this:
+
+DAEMON_CONF="/etc/hostapd/hostapd.conf"
+
+
+ sudo update-rc.d hostapd enable
+systemctl unmask hostapd.service
+sudo service hostapd start
+
+sudo apt-get install bridge-utils
+set ip forwarding
+config /etc/dhcpcd.conf, /etc/network/interfaces
+
 
 ### Camera Feed
 Setup is same as front camera.
