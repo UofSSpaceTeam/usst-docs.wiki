@@ -1,6 +1,6 @@
 This page should cover all of the configuration of the varous computers involved in the rover system, and provide enough information to set up any of them from scratch.
 
-## IPs
+## Network
 The network uses addresses in the range 10.0.0.0/24.  
 First Raspberry pi - 10.0.0.6  
 Second Raspberry pi - 10.0.0.5  
