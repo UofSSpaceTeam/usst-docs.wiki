@@ -107,11 +107,21 @@ sudo service hostapd start
 ```
 Configure the network bridge. In `/etc/dhcpcd.conf` add a section containing the following:
 ```
-...
+denyinterfaces eth0 wlan0
+interface br0
+    static ip_address=10.0.0.5/24
+    static routers=10.0.0.6
+    static domain_name_servers=8.8.8.8
 ```
 And in `/etc/network/interfaces`, add
 ```
-...
+iface eth0 inet manual
+iface eth0 inet6 manual
+iface wlan0 inet manual
+iface wlan0 inet6 manual
+auto br0
+iface br0 inet manual
+    bridge_ports eth0 wlan0
 ```
 And reboot the board
 ### Camera Feed
