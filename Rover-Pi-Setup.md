@@ -1,11 +1,4 @@
-This page should cover all of the configuration of the varous computers involved in the rover system, and provide enough information to set up any of them from scratch.
-
-## Network
-The network uses addresses in the range 10.0.0.0/24.  
-First Raspberry pi - 10.0.0.6  
-Second Raspberry pi - 10.0.0.5  
-DHCP Range - 10.0.0.100-199  
-Default Gateway - First Raspberry pi - 10.0.0.6  
+This page contains the setup required to set up each of the raspberry pis on the rover. Setup for the python environment and running software will not be covered here.
 
 # First Raspberry pi setup
 This pi acts as an internet router, granting devices on the network access to the university WiFi. It also provides DHCP, and the front camera feed. Currently running newest version of Raspbian Lite (Stretch, 4.14, April 2019)
