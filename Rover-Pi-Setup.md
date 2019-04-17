@@ -1,4 +1,4 @@
-This page contains the setup required to set up each of the raspberry pis on the rover. Setup for the python environment and running software will not be covered here.
+This page contains the instructions set up each of the raspberry pis on the rover. Setup for the python environment and running software will not be covered here.
 
 # First Raspberry pi setup
 This pi acts as an internet router, granting devices on the network access to the university WiFi. It also provides DHCP, and the front camera feed. Currently running newest version of Raspbian Lite (Stretch, 4.14, April 2019)
