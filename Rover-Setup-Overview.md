@@ -1,4 +1,4 @@
-The Rover is controlled by a collection of computers running python code and communicating via robocluster. The two raspberry pis in the rover handle supporting wifi connections and supplying internet to the rest of the network. The setup of those Pis is documented [here](https://github.com/UofSSpaceTeam/usst-docs/wiki/Rover-Software-Setup).
+The Rover is controlled by a collection of computers running python code and communicating via robocluster. The two raspberry pis in the rover handle supporting wifi connections and supplying internet to the rest of the network. The setup of those Pis is documented [here](https://github.com/UofSSpaceTeam/usst-docs/wiki/Rover-Pi-Setup).
 
 ## Network
 The network uses addresses in the range 10.0.0.0/24.
