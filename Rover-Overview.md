@@ -7,5 +7,5 @@ Second Raspberry pi - 10.0.0.5
 DHCP Range - 10.0.0.100-199  
 Default Gateway - First Raspberry pi - 10.0.0.6  
 
-Having predicable static addresses is important for some of the network communication, but anything through robocluster is capable of dynamically identifying peers, and only needs to know the network (10.0.0.0/24)
+Having predicable static addresses is important for some of the network communication, but most of the communication between processes is capable of dynamically identifying peers, and only needs to know the network (10.0.0.0/24)
 
