@@ -1,4 +1,4 @@
-TODO - If connection was prevously established, and fails, make single attempt to re-establish, Rename communication_core to core, misc to common
+TODO - If connection was prevously established, and fails, make single attempt to re-establish, Rename communication_core to core, misc to common. Make request decorator use function name as endpoint.
 
 All the rover software is contained in the rover-software repository. It uses a communication system that is inspired by, but seperate from, robocluster. 
 ## Layout
@@ -27,8 +27,8 @@ class Example(Device):
     def __init__(self):
         super().__init__()
 
-    @Device.on_request("example_endpoint")
-    def add_one(self, data):
+    @Device.on_request
+    def example_endpoint(self, data):
         print("Received endpoint request")
         return data + 1
 
@@ -48,7 +48,7 @@ The processes make TCP connections to each other. Devices provide 'endpoints' id
 ### Structure
 Your class should inherit from Device. Make sure to call the base class constructor. Override the main() method, and put your code there. 
 
-To handle incoming messages, add a function with the decorator `@Device.on_request(endpoint_name)` This function will run on a seperate thread whenever another process requests that endpoint. It should return quickly, as a long delay here will cause the process making the request to time out. 
+To handle incoming messages, add a function with the decorator `@Device.on_request` This function will run on a seperate thread whenever another process requests that endpoint, where the endpoint name is the function name. It should return quickly, as a long delay here will cause the process making the request to time out. This function will be called on a seperate thread then the main loop
 
 To make a request to an endpoint, use `success, reply_data = self.request(request_data)` Success will be false if it failed to either send the request, or to get a proper reply from the other process. Processes should be capable of handling intermittent conection dropouts.
 
