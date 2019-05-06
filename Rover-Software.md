@@ -1,4 +1,4 @@
-TODO - If connection was prevously established, and fails, make single attempt to re-establish, Rename communication_core to core, misc to common. Make request decorator use function name as endpoint.
+TODO - If connection was prevously established, and fails, make single attempt to re-establish, Rename communication_core to core, misc to common. Make request decorator use function name as endpoint, make request arg default to None
 
 All the rover software is contained in the rover-software repository. It uses a communication system that is inspired by, but seperate from, robocluster. 
 ## Layout
