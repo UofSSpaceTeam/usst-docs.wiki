@@ -1,5 +1,18 @@
-# How to Use it
-All the rover software is contained in the rover-software repository. It uses a communication system that is inspired by, but seperate from, robocluster. Most of the important code goes in the `processes` folder. To create a new process, start with this template.
+TODO - If connection was prevously established, and fails, make single attempt to re-establish, Rename communication_core to core, misc to common
+
+All the rover software is contained in the rover-software repository. It uses a communication system that is inspired by, but seperate from, robocluster. 
+## Layout
+The `processes` folder contains top-level scripts that handle various functionality. If there's multiple scripts related to a single process, make a subfolder here. The `core` folder holds the code for handling commmunication between processes, as well as scripts for launching and managing processes. The 'common' folder contains general code that may be used by multiple processes. Things in here should not be specific to any one process.
+### Imports
+All imports from other files in the project should be done from the root folder in the repository. To make it possible to import from this folder, we add these two lines
+```
+root_path = os.path.abspath(os.path.join(os.path.dirname(__file__), "../"))
+if root_path not in sys.path: sys.path.append(root_path)
+```
+This example goes one directory up, and adds that one to the root path. If your script is more then one folder down from the root, replace `../` with `../../` as nessisary. If your script is already in the root folder, this isn't necessary.
+
+## Processes
+Most of the important code goes in the `processes` folder. To create a new process, start with this template.
 ```
 import sys
 import os
@@ -10,10 +23,9 @@ if root_path not in sys.path: sys.path.append(root_path)
 from communication_core.device import Device
 
 
-class Thing(Device):
+class Example(Device):
     def __init__(self):
         super().__init__()
-        self.x = 0
 
     @Device.on_request("example_endpoint")
     def add_one(self, data):
@@ -28,38 +40,21 @@ class Thing(Device):
 
 
 if __name__ == "__main__":
-    Thing().run()
+    Example().run()
 ```
 
+### Communication
+The processes make TCP connections to each other. Devices provide 'endpoints' identified by a string, and other devices can send requests to them, and receive replys. All messages passed to or replied from a request should be parseable in json. 
+### Structure
+Your class should inherit from Device. Make sure to call the base class constructor. Override the main() method, and put your code there. 
+
+To handle incoming messages, add a function with the decorator `@Device.on_request(endpoint_name)` This function will run on a seperate thread whenever another process requests that endpoint. It should return quickly, as a long delay here will cause the process making the request to time out. 
+
+To make a request to an endpoint, use `success, reply_data = self.request(request_data)` Success will be false if it failed to either send the request, or to get a proper reply from the other process. Processes should be capable of handling intermittent conection dropouts.
+
+## How it works
+Each process listens on a TCP port for requests to it's endpoints. The TCP sockets use ZMQ, with a REQ/REP pattern. Because multiple processes can't listen on the same TCP port, the first one to start uses 1428, and the remaining programs increment that value by one each time until they get a free one. A connection is established when the first request is made, and kept open either until the program closes, or a message fails to send. A new connection is attempted if another request is made.
+
+The way each process learns about the endpoints provided by other processes is via UDP port 1428. Each process sends multicast packets on this port several times a second, with a list of endpoints, and the port and address they are accessable at. 
 
 
-# How it works
-
-
-
-
-Discovery happens on port 503 via UDP, and Data uses ZMQ REQ/ROUTER socket via TCP
-
-Discovery protocol
-Device keeps database of all available endpoints, with their source IP addresses
-If an endpoint shows up at a new address, replace existing entry in database
-All active endpoints broadcast presence every 0.1s
-No data connections should be attempted until slightly after startup, to allow these messages to be received
-
-Message is list of endpoints hosted. IP sending it is noted by receiver
-
-
-
-Data Protocol
-Devices expose services under an endpoint
-Only one device should ever host a specific endpoint
-When something wants to communicate with a topic, it sends a request and gets a reply
-IP to send request to is identified by discovery system based on the endpoint you want to connect to
-Endpoint is included in request, as single IP might serve multiple endpoints.
-A ZMQ socket is opened when the first request is attempted to an IP, and kept open until a message fails to get reply
-Devices must be designed to allow for delay or failure in sending or receiving messages
-
-Message format - Requests and responses are distinguished by ZMQ
-(endpoint, message) for request
-(True, message) for response
-(False, None) as response for when connection fails
