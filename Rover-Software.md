@@ -26,11 +26,13 @@ from communication_core.device import Device
 class Example(Device):
     def __init__(self):
         super().__init__()
+        self.data
 
     @Device.on_request
     def example_endpoint(self, data):
-        print("Received endpoint request")
-        return data + 1
+        if data is not None:
+            self.data = data
+        return self.data
 
     def main(self):
         print("Launching")
@@ -51,6 +53,8 @@ Your class should inherit from Device. Make sure to call the base class construc
 To handle incoming messages, add a function with the decorator `@Device.on_request` This function will run on a seperate thread whenever another process requests that endpoint, where the endpoint name is the function name. It should return quickly, as a long delay here will cause the process making the request to time out. This function will be called on a seperate thread then the main loop
 
 To make a request to an endpoint, use `success, reply_data = self.request(request_data)` Success will be false if it failed to either send the request, or to get a proper reply from the other process. Processes should be capable of handling intermittent conection dropouts.
+
+For consistancy, we should treat endpoints like parameters. Sending a value will set them, and it will return the value it's set to. Sending None should read the value without setting it. This is up to the processes themselves to implement, and is optional, not all endpoints will fit this pattern.
 
 ## How it works
 Each process listens on a TCP port for requests to it's endpoints. The TCP sockets use ZMQ, with a REQ/REP pattern. Because multiple processes can't listen on the same TCP port, the first one to start uses 1428, and the remaining programs increment that value by one each time until they get a free one. A connection is established when the first request is made, and kept open either until the program closes, or a message fails to send. A new connection is attempted if another request is made.
