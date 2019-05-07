@@ -46,19 +46,19 @@ if __name__ == "__main__":
 ```
 
 ### Communication
-The processes make TCP connections to each other. Devices provide 'endpoints' identified by a string, and other devices can send requests to them, and receive replys. All messages passed to or replied from a request should be parseable in json. 
+The processes make TCP connections to each other. Devices provide 'endpoints' identified by a string, and other devices can send requests to them, and receive replys. All messages passed to or replied from a request must be parseable in json. 
 ### Structure
-Your class should inherit from Device. Make sure to call the base class constructor. Override the main() method, and put your code there. 
+Your class should inherit from Device. Make sure to call the base class constructor. Override the main() method, and put your code there. Run the code by instantiating the class and calling the run() method from the base class.
 
 To handle incoming messages, add a function with the decorator `@Device.on_request` This function will run on a seperate thread whenever another process requests that endpoint, where the endpoint name is the function name. It should return quickly, as a long delay here will cause the process making the request to time out. This function will be called on a seperate thread then the main loop
 
-To make a request to an endpoint, use `success, reply_data = self.request(request_data)` Success will be false if it failed to either send the request, or to get a proper reply from the other process. Processes should be capable of handling intermittent conection dropouts.
+To make a request to an endpoint, use `success, reply_data = self.request(request_data)` Success will be false if the connection failed. If this happens, it's likely that the request fails, but also possible that the reply fails to send. This can also happen when python encounters an error processing the reply. Processes should be capable of handling intermittent conection dropouts.
 
 For consistancy, we should treat endpoints like parameters. Sending a value will set them, and it will return the value it's set to. Sending None should read the value without setting it. This is up to the processes themselves to implement, and is optional, not all endpoints will fit this pattern.
 
 ## How it works
-Each process listens on a TCP port for requests to it's endpoints. The TCP sockets use ZMQ, with a REQ/REP pattern. Because multiple processes can't listen on the same TCP port, the first one to start uses 1428, and the remaining programs increment that value by one each time until they get a free one. A connection is established when the first request is made, and kept open either until the program closes, or a message fails to send. A new connection is attempted if another request is made.
+Each process listens on a TCP port for requests to it's endpoints. The TCP sockets use ZMQ, with a REQ/REP pattern. ZMQ sockets give us defined message boundries, and allow the server to handle sending responses to multiple clients at a time. Because multiple processes can't listen on the same TCP port, the first one to start uses 1428, and additional processes on the same machine increment that value by one each time until they get a free one. A connection is established when the first request is made, and kept open either until the program closes, or a message fails to send. A new connection is attempted if another request is made.
 
-The way each process learns about the endpoints provided by other processes is via UDP port 1428. Each process sends multicast packets on this port several times a second, with a list of endpoints, and the port and address they are accessable at. 
+The way each process learns about the endpoints provided by other processes is via UDP port 1428. Each process sends multicast packets on this port several times a second, with a list of endpoints, and the ports they are accessable at. The address to reach the endpoints at is taken from the source address on the UDP packet.
 
 
