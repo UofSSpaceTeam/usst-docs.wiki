@@ -10,6 +10,7 @@ Default Gateway - First Raspberry pi - 10.0.0.6
 Having predicable static addresses is important for some of the network communication, but most of the communication between processes is capable of dynamically identifying peers, and only needs to know the network (10.0.0.0/24)
 
 TODO:
+
 If connection was prevously established, and fails, make single attempt to re-establish
 
 Rename communication_core to core, misc to common. 
