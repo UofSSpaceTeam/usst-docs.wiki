@@ -50,7 +50,7 @@ Your class should inherit from Device. Make sure to call the base class construc
 
 To handle incoming messages, add a function with the decorator `@Device.on_request` This function will run on a seperate thread whenever another process requests that endpoint, where the endpoint name is the function name. It should return quickly, as a long delay here will cause the process making the request to time out. This function will be called on a seperate thread then the main loop
 
-To make a request to an endpoint, use `success, reply_data = self.request(request_data)` Success will be false if the connection failed. If this happens, it's likely that the request fails, but also possible that the reply fails to send. This can also happen when python encounters an error processing the reply. Processes should be capable of handling intermittent conection dropouts.
+To make a request to an endpoint, use `success, reply_data = self.request(endpoint, request_data)` Success will be false if the connection failed. If this happens, it's likely that the request fails, but also possible that the reply fails to send. This can also happen when python encounters an error processing the reply. Processes should be capable of handling intermittent conection dropouts.
 
 For consistancy, we should treat endpoints like parameters. Sending a value will set them, and it will return the value it's set to. Sending None should read the value without setting it. This is up to the processes themselves to implement, and is optional, not all endpoints will fit this pattern.
 
