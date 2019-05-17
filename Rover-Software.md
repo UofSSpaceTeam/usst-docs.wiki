@@ -43,9 +43,9 @@ if __name__ == "__main__":
     Example().run()
 ```
 
-### Communication
-The processes make TCP connections to each other. Devices provide 'endpoints' identified by a string, and other devices can send requests to them, and receive replys. All messages passed to or replied from a request must be parseable in json. 
 ### Structure
+The processes make TCP connections to each other. Devices provide 'endpoints' identified by a string, and other devices can send requests to them, and receive replys. All messages passed to or replied from a request must be parseable in json. 
+
 Your class should inherit from Device. Make sure to call the base class constructor. Override the main() method, and put your code there. Run the code by instantiating the class and calling the run() method from the base class.
 
 To handle incoming messages, add a function with the decorator `@Device.on_request` This function will run on a seperate thread whenever another process requests that endpoint, where the endpoint name is the function name. It should return quickly, as a long delay here will cause the process making the request to time out. This function will be called on a seperate thread then the main loop
