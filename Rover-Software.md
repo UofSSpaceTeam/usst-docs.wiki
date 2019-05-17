@@ -1,4 +1,4 @@
-All the rover software is contained in the rover-software repository. It uses a communication system that is inspired by, but seperate from, robocluster. 
+All the rover software is contained in the rover-software repository. It uses a communication system that is inspired by, but not connected to robocluster. 
 ## Layout
 The `processes` folder contains top-level scripts that handle various functionality. If there's multiple scripts related to a single process, make a subfolder here. The `core` folder holds the code for handling commmunication between processes, as well as scripts for launching and managing processes. The 'common' folder contains general code that may be used by multiple processes. Things in here should not be specific to any one process.
 ### Imports
