@@ -7,7 +7,7 @@ All imports from other files in the project should be done from the root folder 
 root_path = os.path.abspath(os.path.join(os.path.dirname(__file__), "../"))
 if root_path not in sys.path: sys.path.append(root_path)
 ```
-This example goes one directory up, and adds that one to the root path. If your script is more then one folder down from the root, replace `../` with `../../` as nessisary. If your script is already in the root folder, this isn't necessary.
+This example goes one directory up, and adds that one to the root path. If your script is more then one folder down from the root, replace `../` with `../../` as nessisary.
 
 ## Processes
 Most of the important code goes in the `processes` folder. To create a new process, start with this template.
