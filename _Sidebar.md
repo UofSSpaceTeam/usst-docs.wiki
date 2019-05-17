@@ -11,4 +11,4 @@
 - [Rover Overview](https://github.com/UofSSpaceTeam/usst-docs/wiki/Rover-Overview)
   - [Pi Setup](https://github.com/UofSSpaceTeam/usst-docs/wiki/Rover-Pi-Setup)
   - [Software Setup](https://github.com/UofSSpaceTeam/usst-docs/wiki/Rover-Software)
-  - [Drive Subsystem](https://github.com/UofSSpaceTeam/usst-docs/wiki/Rover-Drive-Subsystem)
+  - [Subsystems](https://github.com/UofSSpaceTeam/usst-docs/wiki/Subsystems)
