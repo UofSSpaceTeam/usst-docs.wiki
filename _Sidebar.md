@@ -8,7 +8,3 @@
   - [Tutorials](https://github.com/UofSSpaceTeam/usst-docs/wiki/Software-Tutorials)
 - [Mechanical](https://github.com/UofSSpaceTeam/usst-docs/wiki/Mechanical)
 - [Science](https://github.com/UofSSpaceTeam/usst-docs/wiki/Science)
-- [Rover Overview](https://github.com/UofSSpaceTeam/usst-docs/wiki/Rover-Overview)
-  - [Pi Setup](https://github.com/UofSSpaceTeam/usst-docs/wiki/Rover-Pi-Setup)
-  - [Software Setup](https://github.com/UofSSpaceTeam/usst-docs/wiki/Rover-Software)
-  - [Subsystems](https://github.com/UofSSpaceTeam/usst-docs/wiki/Subsystems)
