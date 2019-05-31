@@ -1,6 +1,9 @@
 # Notice
 This wiki is deprecated, new content should go in the wiki under the rover-software repo.
 
+***
+
+
 Welcome to the usst-docs wiki! If you're new, check out [Getting Started](https://github.com/UofSSpaceDesignTeam/usst-docs/wiki/Getting-Started-with-USST)!
 
 
