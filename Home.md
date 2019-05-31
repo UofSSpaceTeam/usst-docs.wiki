@@ -1,7 +1,7 @@
+# Notice
+This wiki is deprecated, new content should go in the wiki under the rover-software repo.
+
 Welcome to the usst-docs wiki! If you're new, check out [Getting Started](https://github.com/UofSSpaceDesignTeam/usst-docs/wiki/Getting-Started-with-USST)!
-
-
-New documentation for the rover, started April 2019, can be found [here](https://github.com/UofSSpaceTeam/usst-docs/wiki/Rover-Overview)
 
 
 Follow these links to see more detailed information on the sections of the team:
